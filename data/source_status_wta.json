@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T21:33:15+00:00",
+  "checked_at": "2026-12-13T09:39:32+00:00",
   "tour": "wta",
   "primary_source": "tennis-data.co.uk",
   "fresh_csv_fallback": "Valuebetennis",
@@ -195,17 +195,17 @@
     },
     {
       "year": 2026,
-      "source": "sackmann-compatible-fallback",
+      "source": "valuebetennis",
       "ok": true,
-      "url": "C:\\Users\\valen\\Documents\\Projets\\Projets_Informatiques\\Perso\\tennis-predictions\\data\\sackmann\\wta_matches_2026.csv",
-      "latest_match_date": "2026-05-25",
-      "rows": 1273,
-      "primary_error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "url": "https://www.valuebetennis.com/datasets/valuebetennis-matchs-2026.csv",
+      "latest_match_date": "2026-11-15",
+      "rows": 2334,
+      "primary_error": "HTTP Error 403: Forbidden",
       "error": null
     }
   ],
   "healthy": true,
-  "current_year_source": "sackmann-compatible-fallback",
-  "current_year_url": "C:\\Users\\valen\\Documents\\Projets\\Projets_Informatiques\\Perso\\tennis-predictions\\data\\sackmann\\wta_matches_2026.csv",
-  "current_year_latest_match_date": "2026-05-25"
+  "current_year_source": "valuebetennis",
+  "current_year_url": "https://www.valuebetennis.com/datasets/valuebetennis-matchs-2026.csv",
+  "current_year_latest_match_date": "2026-11-15"
 }
