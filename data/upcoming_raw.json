@@ -1,49 +1,63 @@
 {
- "fetched_at": "2026-12-30T13:56:57+00:00",
+ "fetched_at": "2026-12-31T11:00:54+00:00",
  "source": "https://www.valuebetennis.com/matchs-a-venir.htm",
  "error": null,
  "matches": [
   {
-   "date": "2026-12-30",
-   "time": "15:01",
+   "date": "2026-12-31",
+   "time": "12:51",
    "tournament_id": 17470,
    "tournament": "M25 Marrakech",
    "surface": "Clay",
-   "round": "1st Round",
-   "player1": "Amine Fahim",
-   "player2": "Egor Khotchenkov",
-   "rank1": null,
-   "rank2": null,
-   "odds1": 6.07,
-   "odds2": 1.11
-  },
-  {
-   "date": "2026-12-30",
-   "time": "15:42",
-   "tournament_id": 17470,
-   "tournament": "M25 Marrakech",
-   "surface": "Clay",
-   "round": "1st Round",
-   "player1": "Taha Baadi",
-   "player2": "Alex Marti Pujolras",
-   "rank1": 866,
-   "rank2": 447,
-   "odds1": 5.26,
-   "odds2": 1.14
-  },
-  {
-   "date": "2026-12-30",
-   "time": "15:51",
-   "tournament_id": 17470,
-   "tournament": "M25 Marrakech",
-   "surface": "Clay",
-   "round": "1st Round",
+   "round": "2nd Round",
    "player1": "Calvin Hemery",
-   "player2": "Amine Jamji",
+   "player2": "Youssef Kadiri Hassani",
    "rank1": null,
    "rank2": null,
    "odds1": null,
    "odds2": null
+  },
+  {
+   "date": "2026-12-31",
+   "time": "12:51",
+   "tournament_id": 17470,
+   "tournament": "M25 Marrakech",
+   "surface": "Clay",
+   "round": "2nd Round",
+   "player1": "Sandro Kopp",
+   "player2": "Egor Khotchenkov",
+   "rank1": null,
+   "rank2": null,
+   "odds1": 1.01,
+   "odds2": 24.07
+  },
+  {
+   "date": "2026-12-31",
+   "time": "12:51",
+   "tournament_id": 17470,
+   "tournament": "M25 Marrakech",
+   "surface": "Clay",
+   "round": "2nd Round",
+   "player1": "Kirill Kivattsev",
+   "player2": "Sean Cuenin",
+   "rank1": 743,
+   "rank2": 321,
+   "odds1": 4.97,
+   "odds2": 1.16
+  },
+  {
+   "date": "2026-12-31",
+   "time": "13:35",
+   "tournament_id": 17470,
+   "tournament": "M25 Marrakech",
+   "surface": "Clay",
+   "round": "2nd Round",
+   "player1": "Yassine Dlimi",
+   "player2": "Tiago Pereira",
+   "rank1": 560,
+   "rank2": 328,
+   "odds1": 2.43,
+   "odds2": 1.53
   },
   {
    "date": "2027-01-01",
@@ -56,8 +70,8 @@
    "player2": "Alexander Shevchenko",
    "rank1": 88,
    "rank2": 102,
-   "odds1": null,
-   "odds2": null
+   "odds1": 1.58,
+   "odds2": 2.56
   },
   {
    "date": "2027-01-01",
@@ -84,8 +98,8 @@
    "player2": "Yulia Putintseva",
    "rank1": 39,
    "rank2": 61,
-   "odds1": null,
-   "odds2": null
+   "odds1": 2.22,
+   "odds2": 1.74
   },
   {
    "date": "2027-01-01",
