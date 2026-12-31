@@ -1,63 +1,231 @@
 {
- "fetched_at": "2026-12-31T11:00:54+00:00",
+ "fetched_at": "2026-12-31T21:25:15+00:00",
  "source": "https://www.valuebetennis.com/matchs-a-venir.htm",
  "error": null,
  "matches": [
   {
-   "date": "2026-12-31",
-   "time": "12:51",
-   "tournament_id": 17470,
-   "tournament": "M25 Marrakech",
-   "surface": "Clay",
-   "round": "2nd Round",
-   "player1": "Calvin Hemery",
-   "player2": "Youssef Kadiri Hassani",
-   "rank1": null,
-   "rank2": null,
+   "date": "2027-01-01",
+   "time": "01:00",
+   "tournament_id": 17474,
+   "tournament": "Brisbane International - Brisbane",
+   "surface": "Hard",
+   "round": "qualif. 1",
+   "player1": "Aliaksandra Sasnovich",
+   "player2": "Maddison Inglis",
+   "rank1": 88,
+   "rank2": 155,
+   "odds1": 1.24,
+   "odds2": 4.23
+  },
+  {
+   "date": "2027-01-01",
+   "time": "01:00",
+   "tournament_id": 17474,
+   "tournament": "Brisbane International - Brisbane",
+   "surface": "Hard",
+   "round": "qualif. 1",
+   "player1": "Lizette Cabrera",
+   "player2": "Kristina Liutova",
+   "rank1": 301,
+   "rank2": 105,
+   "odds1": 9.1,
+   "odds2": 1.07
+  },
+  {
+   "date": "2027-01-01",
+   "time": "01:00",
+   "tournament_id": 17474,
+   "tournament": "Brisbane International - Brisbane",
+   "surface": "Hard",
+   "round": "qualif. 1",
+   "player1": "Anastasia Zakharova",
+   "player2": "Irina-Camelia Begu",
+   "rank1": 98,
+   "rank2": 454,
+   "odds1": 1.35,
+   "odds2": 3.32
+  },
+  {
+   "date": "2027-01-01",
+   "time": "01:00",
+   "tournament_id": 17474,
+   "tournament": "Brisbane International - Brisbane",
+   "surface": "Hard",
+   "round": "qualif. 1",
+   "player1": "Jodie Anna Burrage",
+   "player2": "Kayla Day",
+   "rank1": 451,
+   "rank2": 126,
+   "odds1": 2.5,
+   "odds2": 1.56
+  },
+  {
+   "date": "2027-01-01",
+   "time": "02:30",
+   "tournament_id": 17474,
+   "tournament": "Brisbane International - Brisbane",
+   "surface": "Hard",
+   "round": "qualif. 1",
+   "player1": "Anastasiia Sobolieva",
+   "player2": "Noma Akugue Noha",
+   "rank1": 170,
+   "rank2": 118,
+   "odds1": 2.73,
+   "odds2": 1.48
+  },
+  {
+   "date": "2027-01-01",
+   "time": "02:30",
+   "tournament_id": 17474,
+   "tournament": "Brisbane International - Brisbane",
+   "surface": "Hard",
+   "round": "qualif. 1",
+   "player1": "Oleksandra Oliynykova",
+   "player2": "Olivia Gadecki",
+   "rank1": 78,
+   "rank2": 357,
+   "odds1": 3.22,
+   "odds2": 1.36
+  },
+  {
+   "date": "2027-01-01",
+   "time": "02:30",
+   "tournament_id": 17474,
+   "tournament": "Brisbane International - Brisbane",
+   "surface": "Hard",
+   "round": "qualif. 1",
+   "player1": "Polina Kudermetova",
+   "player2": "Rebecca Sramkova",
+   "rank1": 87,
+   "rank2": 154,
+   "odds1": 1.77,
+   "odds2": 2.09
+  },
+  {
+   "date": "2027-01-01",
+   "time": "02:30",
+   "tournament_id": 17474,
+   "tournament": "Brisbane International - Brisbane",
+   "surface": "Hard",
+   "round": "qualif. 1",
+   "player1": "Tahlia Kokkinis",
+   "player2": "Lucia Bronzetti",
+   "rank1": 522,
+   "rank2": 132,
+   "odds1": 3.57,
+   "odds2": 1.31
+  },
+  {
+   "date": "2027-01-01",
+   "time": "04:00",
+   "tournament_id": 17474,
+   "tournament": "Brisbane International - Brisbane",
+   "surface": "Hard",
+   "round": "qualif. 1",
+   "player1": "Maria Timofeeva",
+   "player2": "Teodora Kostovic",
+   "rank1": 69,
+   "rank2": 141,
+   "odds1": 1.39,
+   "odds2": 3.11
+  },
+  {
+   "date": "2027-01-01",
+   "time": "04:00",
+   "tournament_id": 17474,
+   "tournament": "Brisbane International - Brisbane",
+   "surface": "Hard",
+   "round": "qualif. 1",
+   "player1": "Jil Teichmann",
+   "player2": "Katarzyna Kawa",
+   "rank1": 153,
+   "rank2": 117,
+   "odds1": 1.5,
+   "odds2": 2.65
+  },
+  {
+   "date": "2027-01-01",
+   "time": "04:00",
+   "tournament_id": 17474,
+   "tournament": "Brisbane International - Brisbane",
+   "surface": "Hard",
+   "round": "qualif. 1",
+   "player1": "Shuai Zhang",
+   "player2": "Storm Hunter",
+   "rank1": 92,
+   "rank2": 181,
+   "odds1": 1.42,
+   "odds2": 2.95
+  },
+  {
+   "date": "2027-01-01",
+   "time": "04:00",
+   "tournament_id": 17474,
+   "tournament": "Brisbane International - Brisbane",
+   "surface": "Hard",
+   "round": "qualif. 1",
+   "player1": "I Wen Wan",
+   "player2": "Elizara Yaneva",
+   "rank1": 578,
+   "rank2": 130,
    "odds1": null,
    "odds2": null
   },
   {
-   "date": "2026-12-31",
-   "time": "12:51",
-   "tournament_id": 17470,
-   "tournament": "M25 Marrakech",
-   "surface": "Clay",
-   "round": "2nd Round",
-   "player1": "Sandro Kopp",
-   "player2": "Egor Khotchenkov",
-   "rank1": null,
-   "rank2": null,
-   "odds1": 1.01,
-   "odds2": 24.07
+   "date": "2027-01-01",
+   "time": "01:35",
+   "tournament_id": 17467,
+   "tournament": "M25 Bali",
+   "surface": "Hard",
+   "round": "Quarterfinals",
+   "player1": "Ryuki Matsuda",
+   "player2": "Manas Manoj Dhamne",
+   "rank1": 670,
+   "rank2": 410,
+   "odds1": 2.92,
+   "odds2": 1.38
   },
   {
-   "date": "2026-12-31",
-   "time": "12:51",
-   "tournament_id": 17470,
-   "tournament": "M25 Marrakech",
-   "surface": "Clay",
-   "round": "2nd Round",
-   "player1": "Kirill Kivattsev",
-   "player2": "Sean Cuenin",
-   "rank1": 743,
-   "rank2": 321,
-   "odds1": 4.97,
-   "odds2": 1.16
+   "date": "2027-01-01",
+   "time": "01:35",
+   "tournament_id": 17467,
+   "tournament": "M25 Bali",
+   "surface": "Hard",
+   "round": "Quarterfinals",
+   "player1": "Robert Strombachs",
+   "player2": "Mukund Sasikumar",
+   "rank1": 388,
+   "rank2": 691,
+   "odds1": 1.15,
+   "odds2": 5.08
   },
   {
-   "date": "2026-12-31",
-   "time": "13:35",
-   "tournament_id": 17470,
-   "tournament": "M25 Marrakech",
-   "surface": "Clay",
-   "round": "2nd Round",
-   "player1": "Yassine Dlimi",
-   "player2": "Tiago Pereira",
-   "rank1": 560,
-   "rank2": 328,
-   "odds1": 2.43,
-   "odds2": 1.53
+   "date": "2027-01-01",
+   "time": "01:35",
+   "tournament_id": 17467,
+   "tournament": "M25 Bali",
+   "surface": "Hard",
+   "round": "Quarterfinals",
+   "player1": "Sam Ryan Ziegann",
+   "player2": "Aziz Dougaz",
+   "rank1": 782,
+   "rank2": 377,
+   "odds1": 8.45,
+   "odds2": 1.07
+  },
+  {
+   "date": "2027-01-01",
+   "time": "01:35",
+   "tournament_id": 17467,
+   "tournament": "M25 Bali",
+   "surface": "Hard",
+   "round": "Quarterfinals",
+   "player1": "Fitriadi M Rifqi",
+   "player2": "Moez Echargui",
+   "rank1": 519,
+   "rank2": 356,
+   "odds1": 3.0,
+   "odds2": 1.37
   },
   {
    "date": "2027-01-01",
@@ -84,8 +252,8 @@
    "player2": "Jerome Kym",
    "rank1": 30,
    "rank2": 147,
-   "odds1": null,
-   "odds2": null
+   "odds1": 1.42,
+   "odds2": 3.14
   },
   {
    "date": "2027-01-01",
@@ -112,8 +280,64 @@
    "player2": "Belinda Bencic",
    "rank1": 12,
    "rank2": 20,
+   "odds1": 2.6,
+   "odds2": 1.57
+  },
+  {
+   "date": "2027-01-01",
+   "time": "06:00",
+   "tournament_id": 17469,
+   "tournament": "W35 Pune",
+   "surface": "Hard",
+   "round": "Quarterfinals",
+   "player1": "Elina Nepliy",
+   "player2": "Ekaterina Yashina",
+   "rank1": 437,
+   "rank2": 525,
    "odds1": null,
    "odds2": null
+  },
+  {
+   "date": "2027-01-01",
+   "time": "06:05",
+   "tournament_id": 17469,
+   "tournament": "W35 Pune",
+   "surface": "Hard",
+   "round": "Quarterfinals",
+   "player1": "Sahaja Yamalapalli",
+   "player2": "Zuzanna Pawlikowska",
+   "rank1": 424,
+   "rank2": 331,
+   "odds1": 1.47,
+   "odds2": 2.61
+  },
+  {
+   "date": "2027-01-01",
+   "time": "07:35",
+   "tournament_id": 17469,
+   "tournament": "W35 Pune",
+   "surface": "Hard",
+   "round": "Quarterfinals",
+   "player1": "Ella Seidel",
+   "player2": "Shrivalli Rashmikaa Bhamidipaty",
+   "rank1": 231,
+   "rank2": 814,
+   "odds1": 1.3,
+   "odds2": 3.37
+  },
+  {
+   "date": "2027-01-01",
+   "time": "07:35",
+   "tournament_id": 17469,
+   "tournament": "W35 Pune",
+   "surface": "Hard",
+   "round": "Quarterfinals",
+   "player1": "Maria Golovina",
+   "player2": "Victoria Milovanova",
+   "rank1": 365,
+   "rank2": 421,
+   "odds1": 1.84,
+   "odds2": 1.92
   },
   {
    "date": "2027-01-02",
@@ -126,8 +350,8 @@
    "player2": "Emma Raducanu",
    "rank1": 34,
    "rank2": 107,
-   "odds1": null,
-   "odds2": null
+   "odds1": 2.8,
+   "odds2": 1.5
   },
   {
    "date": "2027-01-02",
@@ -140,8 +364,8 @@
    "player2": "Clara Tauson",
    "rank1": 71,
    "rank2": 56,
-   "odds1": null,
-   "odds2": null
+   "odds1": 2.5,
+   "odds2": 1.6
   },
   {
    "date": "2027-01-02",
@@ -154,8 +378,8 @@
    "player2": "Maria Sakkari",
    "rank1": 7,
    "rank2": 29,
-   "odds1": null,
-   "odds2": null
+   "odds1": 1.46,
+   "odds2": 2.95
   },
   {
    "date": "2027-01-02",
@@ -168,8 +392,8 @@
    "player2": "Arthur Fery",
    "rank1": 6,
    "rank2": 34,
-   "odds1": null,
-   "odds2": null
+   "odds1": 1.23,
+   "odds2": 4.77
   },
   {
    "date": "2027-01-02",
@@ -182,8 +406,8 @@
    "player2": "Holger Rune",
    "rank1": 7,
    "rank2": 322,
-   "odds1": null,
-   "odds2": null
+   "odds1": 2.24,
+   "odds2": 1.73
   },
   {
    "date": "2027-01-02",
@@ -196,8 +420,8 @@
    "player2": "Stefanos Tsitsipas",
    "rank1": 14,
    "rank2": 36,
-   "odds1": null,
-   "odds2": null
+   "odds1": 1.58,
+   "odds2": 2.55
   },
   {
    "date": "2027-01-02",
@@ -224,8 +448,8 @@
    "player2": "Tomas Martin Etcheverry",
    "rank1": 28,
    "rank2": 29,
-   "odds1": null,
-   "odds2": null
+   "odds1": 1.62,
+   "odds2": 2.46
   },
   {
    "date": "2027-01-03",
@@ -252,8 +476,8 @@
    "player2": "Solana Sierra",
    "rank1": 14,
    "rank2": 104,
-   "odds1": null,
-   "odds2": null
+   "odds1": 1.13,
+   "odds2": 7.21
   }
  ]
 }
